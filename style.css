@@ -1,0 +1,133 @@
+/* ===== Общие стили ===== */
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #2b2b2b;
+  background-color: #f7f9fc;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+a {
+  color: #007a88;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Структура ===== */
+.resume-container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+/* ===== Левая панель ===== */
+.sidebar {
+  background-color: #0d2e42;
+  color: white;
+  width: 30%;
+  padding: 30px 20px;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #36c1c8;
+}
+
+.sidebar h1 {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.city {
+  margin-bottom: 25px;
+  color: #9fdce0;
+}
+
+.sidebar h2 {
+  border-bottom: 1px solid #3d5a6c;
+  padding-bottom: 5px;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar ul li {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+/* ===== Основная часть ===== */
+.content {
+  width: 70%;
+  padding: 40px 60px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.job h3 {
+  color: #007a88;
+  margin-bottom: 5px;
+}
+
+ul {
+  margin-top: 5px;
+}
+
+.btn {
+  display: block;
+  margin: 40px auto 10px auto;
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007a88;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #00a4b4;
+}
+
+/* ===== Футер ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #0d2e42;
+  color: white;
+}
+
+/* ===== Адаптив ===== */
+@media (max-width: 900px) {
+  .resume-container {
+    flex-direction: column;
+  }
+  .sidebar, .content {
+    width: 100%;
+  }
+  .content {
+    padding: 20px;
+  }
+}
